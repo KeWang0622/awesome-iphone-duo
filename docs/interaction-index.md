@@ -213,6 +213,7 @@ A documented role or continuity on the outer screen. This does not imply simulta
 | [OutSpan](../README.md#app-outspan) | Available | [Primary](https://apps.apple.com/us/app/outspan/id6814314176) |
 | [Penta - CD Player & Changer](../README.md#app-penta-cd-player-changer) | Available | [Primary](https://apps.apple.com/us/app/penta-cd-player-changer/id6806427066) |
 | [Scry](../README.md#app-scry) | Available | [Primary](https://bravely.dev/iphone-duo) |
+| [Sidefill](../README.md#app-sidefill) | Available | [Primary](https://apps.apple.com/app/id6830004679) |
 | [Sill](../README.md#app-sill) | Available | [Primary](https://github.com/Saffsanity/sill) |
 | [SixtyFive Camera](../README.md#app-sixtyfive-camera) | Available | [Primary](https://apps.apple.com/us/app/sixtyfive-camera/id6788836035) |
 | [Teleprompter](../README.md#app-teleprompter) | Available | [Primary](https://apps.apple.com/us/app/teleprompter/id941620509) |

@@ -4,9 +4,9 @@
 
 A source-linked field guide to interesting things you can do with [Apple's iPhone Duo](https://www.apple.com/iphone-duo/). Find apps by their documented fold interactions, understand what each setup needs, or explore an experiment you can build on.
 
-**169 apps and projects · 142 available · 10 source builds · 11 prototypes · 6 previews**
+**170 apps and projects · 143 available · 10 source builds · 11 prototypes · 6 previews**
 
-Latest source review: **2026-10-26**. Individual dates and references live in the [catalog](data/apps.json).
+Latest source review: **2026-12-20**. Individual dates and references live in the [catalog](data/apps.json).
 
 [Browse by interaction](docs/interaction-index.md) · [Pocket laptop guide](docs/laptop-guide.md) · [Things to try](docs/workflows.md) · [Search offline](docs/tooling.md) · [Related projects](docs/landscape.md)
 
@@ -281,6 +281,7 @@ Hinge measurements and small tools with a documented Duo-specific use.
 - <a id="app-foldlab"></a>[FoldLab](https://apps.apple.com/us/app/foldlab-hinge-fold-tools/id6814885312) - Read hinge angles, save reference targets and use slope or miter tools, with a companion reading on the cover. [Primary](https://apps.apple.com/us/app/foldlab-hinge-fold-tools/id6814885312).
 - <a id="app-hinge-caliper"></a>[Hinge Caliper](https://apps.apple.com/us/app/hinge-caliper/id6819039427) - Estimate an object's thickness from the hinge angle, with an optional spoken reading and cover-display measurement. [Primary](https://apps.apple.com/us/app/hinge-caliper/id6819039427).
 - <a id="app-outspan"></a>[OutSpan](https://apps.apple.com/us/app/outspan/id6814314176) - Expand Safari pages underneath its side controls on Duo's cover display or while browsing beside another app. [Primary](https://apps.apple.com/us/app/outspan/id6814314176).
+- <a id="app-sidefill"></a>[Sidefill](https://apps.apple.com/app/id6830004679) - Safari extension for iPhone Duo that extends phone-width pages across the outer display under Safari's side controls and shifts links, menus, and buttons into tappable reach. [Primary](https://apps.apple.com/app/id6830004679).
 
 ## Source projects and experiments
 

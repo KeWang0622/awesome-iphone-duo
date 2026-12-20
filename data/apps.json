@@ -2778,6 +2778,24 @@
     "id": "outspan"
   },
   {
+    "name": "Sidefill",
+    "category": "Utilities and measurements",
+    "url": "https://apps.apple.com/app/id6830004679",
+    "description": "Safari extension for iPhone Duo that extends phone-width pages across the outer display under Safari's side controls and shifts links, menus, and buttons into tappable reach.",
+    "evidence_url": "https://apps.apple.com/app/id6830004679",
+    "evidence_note": "The developer App Store description for version 26.49.0 (iOS 26.0 or later; paid one-time purchase, no subscription) documents full-width page layout under Safari's side controls on the iPhone Duo's outer display. It also documents a per-site Wide or Off toggle in Safari's page menu and notes that desktop-width pages are left untouched.",
+    "tier": "primary",
+    "availability": "available",
+    "checked_at": "2026-12-20",
+    "features": [
+      "cover-display"
+    ],
+    "feature_evidence": {
+      "cover-display": "https://apps.apple.com/app/id6830004679"
+    },
+    "id": "sidefill"
+  },
+  {
     "name": "Accorduon",
     "category": "Source projects and experiments",
     "url": "https://github.com/artemnovichkov/Accorduon",
